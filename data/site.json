@@ -1,0 +1,107 @@
+{
+  "clinicName": "Smile & Co. Dental",
+  "tagline": "Modern Dentistry for a Brighter Smile",
+  "contact": {
+    "address": "123 Dental Way, Suite 100, City, State 12345",
+    "phone": "+1 (555) 123-4567",
+    "email": "hello@smilecodental.com",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.95373531531664!3d-37.81720997975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sEnvato!5e0!3m2!1sen!2sus!4v1611818314981!5m2!1sen!2sus"
+  },
+  "timings": [
+    { "day": "Monday", "hours": "8:00 AM - 6:00 PM" },
+    { "day": "Tuesday", "hours": "8:00 AM - 6:00 PM" },
+    { "day": "Wednesday", "hours": "8:00 AM - 6:00 PM" },
+    { "day": "Thursday", "hours": "8:00 AM - 6:00 PM" },
+    { "day": "Friday", "hours": "8:00 AM - 4:00 PM" },
+    { "day": "Saturday", "hours": "9:00 AM - 2:00 PM" },
+    { "day": "Sunday", "hours": "Closed" }
+  ],
+  "services": [
+    {
+      "id": "teeth-whitening",
+      "title": "Teeth Whitening",
+      "description": "Professional teeth whitening for a brighter, more confident smile.",
+      "icon": "sparkles",
+      "image": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "dental-implants",
+      "title": "Dental Implants",
+      "description": "Permanent and natural-looking solutions for missing teeth.",
+      "icon": "shield",
+      "image": "https://www.mosefamilydentistry.com/wp-content/uploads/2024/02/difference-between-dentist-and-dentistry.jpg"
+    },
+    {
+      "id": "checkups",
+      "title": "Routine Checkups",
+      "description": "Comprehensive dental exams to maintain optimal oral health.",
+      "icon": "stethoscope",
+      "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "orthodontics",
+      "title": "Orthodontics",
+      "description": "Clear aligners and traditional braces for perfectly straight teeth.",
+      "icon": "smile",
+      "image": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Sarah Johnson",
+      "rating": 5,
+      "comment": "Absolutely the best dental experience I've ever had. The staff is incredibly friendly and professional."
+    },
+    {
+      "name": "Michael Smith",
+      "rating": 5,
+      "comment": "State-of-the-art facility and painless procedures. Highly recommend Dr. Smile & Co. to everyone."
+    },
+    {
+      "name": "Emily Davis",
+      "rating": 4,
+      "comment": "Great service and very accommodating with scheduling. The whitening treatment worked wonders!"
+    }
+  ],
+  "hero": {
+    "mode": "carousel",
+    "slides": [
+      {
+        "title": "Your Journey to a Perfect Smile",
+        "subtitle": "Experience modern dentistry in a comfortable, relaxing environment.",
+        "image": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1600&q=80",
+        "ctaText": "Book Appointment"
+      },
+      {
+        "title": "Advanced Dental Implants",
+        "subtitle": "Restore your confidence with permanent, natural-looking solutions.",
+        "image": "https://www.mosefamilydentistry.com/wp-content/uploads/2024/02/difference-between-dentist-and-dentistry.jpg",
+        "ctaText": "Learn More"
+      }
+    ],
+    "intro": {
+      "layout": "intro-left",
+      "title": "Welcome to Smile & Co.",
+      "subtitle": "We are dedicated to providing the highest quality dental care for you and your family in a comfortable and friendly environment.",
+      "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1600&q=80",
+      "ctaText": "Book Now"
+    }
+  },
+  "whyChooseUs": [
+    {
+      "title": "Expert Team",
+      "description": "Highly qualified professionals dedicated to your care.",
+      "icon": "award"
+    },
+    {
+      "title": "Modern Tech",
+      "description": "Using the latest technology for painless treatments.",
+      "icon": "zap"
+    },
+    {
+      "title": "Comfort First",
+      "description": "A relaxing environment to ease any dental anxiety.",
+      "icon": "heart"
+    }
+  ]
+}

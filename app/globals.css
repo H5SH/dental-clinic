@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
 :root {
+  /* Color Palette - Default Theme (Soft Blues & Whites) */
+  --primary: #0284c7; /* Sky 600 */
+  --primary-hover: #0369a1; /* Sky 700 */
+  --secondary: #e0f2fe; /* Sky 100 */
+  --accent: #38bdf8; /* Sky 400 */
+  
   --background: #ffffff;
-  --foreground: #171717;
+  --surface: #f8fafc; /* Slate 50 */
+  --foreground: #0f172a; /* Slate 900 */
+  --text-muted: #64748b; /* Slate 500 */
+  
+  --border: #e2e8f0; /* Slate 200 */
+  
+  /* Radii */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
 }
 
 @theme inline {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary-hover text-white font-semibold py-3 px-6 rounded-[var(--radius-md)] transition-colors duration-300 inline-flex items-center justify-center text-center cursor-pointer;
+  }
+  .btn-secondary {
+    @apply bg-secondary hover:bg-slate-200 text-primary font-semibold py-3 px-6 rounded-[var(--radius-md)] transition-colors duration-300 inline-flex items-center justify-center text-center cursor-pointer;
+  }
+  .card {
+    @apply bg-background border border-border rounded-[var(--radius-lg)] shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden;
+  }
+  .section-padding {
+    @apply py-16 md:py-24 px-6 md:px-12 lg:px-24;
+  }
+  .heading-lg {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 tracking-tight;
+  }
+  .heading-md {
+    @apply text-3xl md:text-4xl font-bold text-foreground mb-4 tracking-tight;
+  }
+  .heading-sm {
+    @apply text-xl md:text-2xl font-semibold text-foreground mb-2;
+  }
+  .text-body {
+    @apply text-text-muted leading-relaxed text-lg;
   }
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
